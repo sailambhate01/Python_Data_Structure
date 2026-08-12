@@ -1,0 +1,15 @@
+
+id = [10, 25, 30, 45, 50]
+
+key = int(input("Enter the number to search: "))
+
+found = False
+
+for i in range(len(id)):
+    if id[i] == key:
+        print("ID found at index : ",i)
+        found = True
+        break
+
+if not found:
+    print("ID not found")
